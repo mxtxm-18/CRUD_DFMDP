@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS crud_java;
+USE crud_java;
+
+CREATE TABLE IF NOT EXISTS personas (
+    id      INT AUTO_INCREMENT PRIMARY KEY,
+    nombre  VARCHAR(100) NOT NULL,
+    correo  VARCHAR(100) NOT NULL
+);
